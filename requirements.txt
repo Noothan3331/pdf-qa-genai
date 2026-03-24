@@ -1,0 +1,6 @@
+flask
+flask-cors
+PyMuPDF
+numpy
+sentence-transformers
+huggingface_hub
